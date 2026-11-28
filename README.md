@@ -125,3 +125,12 @@ An iOS application focused on speech practice, fluency improvement, and speech f
 <p align="center">
   ⭐ Thanks for visiting my profile! Have a great day.
 </p>
+
+
+---
+
+## 🐍 Contribution Snake
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/sanjeet-ppandeyy/sanjeet-ppandeyy/output/github-contribution-grid-snake.svg" alt="Contribution Snake Animation" />
+</p>
