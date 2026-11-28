@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=sanjeet-ppandeyy&label=Profile+Views&color=8A2BE2&style=flat" alt="Profile views" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2500&pause=1000&color=A970FF&center=true&vCenter=true&width=750&lines=Problem+Solver;Critical+Thinker;Fast+Learner;Java+Developer;Frontend+Developer;Swift+iOS+Developer;Exploring+Backend+Development" alt="Typing animation" />
 </p>
 
 ---
