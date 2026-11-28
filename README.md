@@ -95,6 +95,38 @@ An iOS application designed to help users practice speech, improve fluency, and 
 
 ---
 
+---
+
+## 🏆 Coding Achievements
+
+<p align="center">
+
+<img src="https://img.shields.io/badge/LeetCode-365_Days_Challenge-orange?style=for-the-badge&logo=leetcode" />
+
+<img src="https://img.shields.io/badge/LeetCode-200_Days_2026-yellow?style=for-the-badge&logo=leetcode" />
+
+<img src="https://img.shields.io/badge/LeetCode-100_Days_2026-blue?style=for-the-badge&logo=leetcode" />
+
+<img src="https://img.shields.io/badge/LeetCode-50_Days_2026-green?style=for-the-badge&logo=leetcode" />
+
+<img src="https://img.shields.io/badge/LeetCode-50_Days_2025-brightgreen?style=for-the-badge&logo=leetcode" />
+
+<img src="https://img.shields.io/badge/LeetCode-October_LeetCoding_Challenge-purple?style=for-the-badge&logo=leetcode" />
+
+<img src="https://img.shields.io/badge/CodeChef-50_Problems_Solved-brown?style=for-the-badge&logo=codechef" />
+
+</p>
+
+<p align="center">
+
+<a href="https://codolio.com/profile/sanjeet1">
+  <img src="https://img.shields.io/badge/View_All_Coding_Achievements-Codolio-blueviolet?style=for-the-badge" />
+</a>
+
+</p>
+
+---
+
 ## 🌐 Connect With Me
 
 <p align="center">
