@@ -161,7 +161,7 @@ An iOS application designed to help users practice speech, improve fluency, and 
 
 ---
 
-## 🐍 Contribution Snake
+## 🐍 Contribution 
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/sanjeet-ppandeyy/sanjeet-ppandeyy/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake Animation" />
