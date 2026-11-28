@@ -5,10 +5,6 @@
 </h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=2500&pause=1000&color=A970FF&center=true&vCenter=true&width=700&lines=Java+Developer;Frontend+Developer;Swift+iOS+Developer;Learning+Backend+Development;Building+Real+World+Projects" alt="Typing animation" />
-</p>
-
-<p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2500&pause=1000&color=A970FF&center=true&vCenter=true&width=750&lines=Problem+Solver;Critical+Thinker;Fast+Learner;Java+Developer;Frontend+Developer;Swift+iOS+Developer;Exploring+Backend+Development" alt="Typing animation" />
 </p>
 
@@ -74,9 +70,11 @@ A software project for managing library resources and related operations.
 
 ### 🗣️ Speech Fluency iOS App
 
-An iOS application focused on speech practice, fluency improvement, and speech feedback.
+An iOS application designed to help users practice speech, improve fluency, and receive feedback on their speaking.
 
 🚧 Currently in development.
+
+🔗 **Repository:** [Speech Fluency App](https://github.com/sanjeet-ppandeyy/Speech-Fluency-app)
 
 ---
 
@@ -129,6 +127,10 @@ An iOS application focused on speech practice, fluency improvement, and speech f
 
 ---
 
+---
+
 ## 🐍 Contribution Snake
 
-<img src="https://raw.githubusercontent.com/sanjeet-ppandeyy/sanjeet-ppandeyy/output/github-contribution-grid-snake.svg" />
+<p align="center">
+  <img src="https://raw.githubusercontent.com/sanjeet-ppandeyy/sanjeet-ppandeyy/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake Animation" />
+</p>
