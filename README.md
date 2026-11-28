@@ -83,29 +83,26 @@ An iOS application focused on speech practice, fluency improvement, and speech f
 <p align="center">
 
 <a href="https://linkedin.com/in/sanjeet-pandey-1306a92a4">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn" />
+<img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
 </a>
 
 <a href="https://x.com/Sanjeetppandeyy">
-  <img src="https://img.shields.io/badge/X-Follow-black?style=for-the-badge&logo=x&logoColor=white" alt="X" />
+<img src="https://img.shields.io/badge/X-Follow-black?style=for-the-badge&logo=x&logoColor=white" />
+</a>
+
+<a href="https://codolio.com/profile/sanjeet1">
+<img src="https://img.shields.io/badge/Codolio-DSA%20%26%20Problem%20Solving-orange?style=for-the-badge" />
 </a>
 
 <a href="https://sanjeet-ppandeyy.github.io/portfolio/">
-  <img src="https://img.shields.io/badge/Portfolio-Visit-purple?style=for-the-badge&logo=google-chrome" alt="Portfolio" />
+<img src="https://img.shields.io/badge/Portfolio-Visit-purple?style=for-the-badge&logo=google-chrome" />
 </a>
 
 <a href="mailto:sanjeetppandeyy@gmail.com">
-  <img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail" alt="Email" />
+<img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail" />
 </a>
 
 </p>
-
----
-
-<h3 align="center">
-  💡 "Consistency is the key to becoming a better developer."
-</h3>
-
 <p align="center">
   ⭐ Thanks for visiting my profile! Have a great day.
 </p>
