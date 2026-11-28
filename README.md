@@ -16,14 +16,33 @@
 
 ## 👨‍💻 About Me
 
-- 🎓 Computer Science Engineering student at **Galgotias University**
-- 💻 Interested in Software Development
+- 🎓 Computer Science Engineering student at Galgotias University
+- 💻 Passionate about software development and technology
+- 🧠 Strong problem-solving skills
+- 🔍 Critical thinker with an analytical mindset
+- ⚡ Fast learner who adapts quickly to new technologies
 - ☕ Java Developer
 - 🌐 Frontend Developer
 - 🍎 Exploring iOS Development with Swift
 - 🌱 Currently learning Backend Development
-- 🚀 Building projects to solve real-world problems
-- 🎯 Focused on continuous learning and improving my skills
+- 🚀 Love building projects and solving real-world problems
+- 🎯 Focused on continuous learning and self-improvement
+
+---
+
+## 💡 Soft Skills
+
+<p align="center">
+
+<img src="https://img.shields.io/badge/Problem_Solving-Strong-blue?style=for-the-badge&logo=brain" />
+
+<img src="https://img.shields.io/badge/Critical_Thinking-Analytical-purple?style=for-the-badge" />
+
+<img src="https://img.shields.io/badge/Fast_Learner-Adaptive-green?style=for-the-badge" />
+
+<img src="https://img.shields.io/badge/Continuous_Learning-Growth-orange?style=for-the-badge" />
+
+</p>
 
 ---
 
